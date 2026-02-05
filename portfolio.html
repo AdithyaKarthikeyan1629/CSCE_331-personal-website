@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coding Website</title>  
-    <link rel="stylesheet" href="style_2.css">
+    <link id="mainStyleSheet" rel="stylesheet" href="style_2.css">
+    <script src="swap.js"></script>
     <!-- Font -->
 
    <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +20,7 @@
         <div class="image">
             <img src = "me.JPG" alt = "Adithya Karthikeyan"> 
         </div>
-        <t1> Adithya Karthikeyan </t1>
+        <t1>  Adithya Karthikeyan </t1>
 
         <t2> CSCE '28</t2>
 
@@ -36,7 +37,7 @@
                 </div>
 
                 <div class="value">
-                    Houston, TX
+                    <place_text> Houston, TX </place_text>
                 </div>
             </div>
         </div>
@@ -106,7 +107,7 @@
             <a href = "portfolio.html" class = "page_links active">Portfolio </a> | 
             <a href = "qualifications.html" class = "page_links">Qualifications</a> | 
             <a href = "service.html" class = "page_links">Service</a> | 
-            <a href = "service.html" class = "page_links">Style 2</a> | 
+            <a href="#" onclick="toggleStyle(); return false;" class="page_links">Styles</a> | 
             <a href = "genai.html" class = "page_links">AI</a>
         </nav>
         
@@ -147,7 +148,7 @@
 
             <div class = "portfolio_total">
                 <div class = "port_header"> 
-                    <a href = "https://github.com/vanshb03/Summer2026-Internships" class = "port_links">Talio (Work in Progress) </a>
+                    <a href = "https://github.com/vanshb03/Summer2026-Internships" class = "port_links">Talio (Not Done) </a>
                 </div>
             <div class ="port_text">
                 Implemented a scalable full stack mobile app using Flutter and Dart for tracking over 1,000 internship listings.<br> 

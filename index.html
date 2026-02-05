@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coding Website</title>  
-    <link rel="stylesheet" href="style_2.css">
-    <!-- Font -->
+    <link id="mainStyleSheet" rel="stylesheet" href="style_2.css">
+    <script src="swap.js"></script>
 
-   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=Cinzel:wght@400..900&family=Lilex:ital,wght@0,100..700;1,100..700&family=Noto+Sans+Tamil:wght@100..900&display=swap" rel="stylesheet">
 
@@ -25,7 +26,7 @@
 
         <div class = "divider"></div>
         
-        <div class="info_box">
+        <div class="info_box_landing">
             <div class = "info_black">
                 <img src="location.svg" alt="Location" class="icons">
             </div>
@@ -36,12 +37,12 @@
                 </div>
 
                 <div class="value">
-                    Houston, TX
+                    <place_text> Houston, TX </place_text>
                 </div>
             </div>
         </div>
 
-        <div class="info_box">
+        <div class="info_box_landing">
             <div class = "info_black">
                 <img src="email.svg" alt="Location" class="icons">
             </div>
@@ -57,7 +58,7 @@
             </div>
         </div>
 
-        <div class="info_box">
+        <div class="info_box_landing">
             <div class = "info_black">
                 <img src="linkedin.svg" alt="Location" class="icons">
             </div>
@@ -73,7 +74,7 @@
             </div>
         </div>
 
-        <div class="info_box">
+        <div class="info_box_landing">
             <div class = "info_black">
                 <img src="github2.svg" alt="Location" class="icons">
             </div>
@@ -106,10 +107,13 @@
             <a href = "portfolio.html" class = "page_links">Portfolio </a> | 
             <a href = "qualifications.html" class = "page_links">Qualifications</a> | 
             <a href = "service.html" class = "page_links">Service</a> | 
-            <a href = "service.html" class = "page_links">Style 2</a> | 
+            <a href="#" onclick="toggleStyle(); return false;" class="page_links">Styles</a> | 
             <a href = "genai.html" class = "page_links">AI</a>
         </nav>
-        
+        <div class="image_L">
+            <img src = "me.JPG" alt = "Adithya Karthikeyan"> 
+        </div>
+
         <div class = "about">
             About me
            

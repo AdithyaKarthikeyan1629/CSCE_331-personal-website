@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coding Website</title>  
-    <link rel="stylesheet" href="style_2.css">
+    <link id="mainStyleSheet" rel="stylesheet" href="style_2.css">
+    <link rel="preload" href="style_1.css" as="style"> 
+    <script src="swap.js"></script>
     <!-- Font -->
 
    <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +38,7 @@
                 </div>
 
                 <div class="value">
-                    Houston, TX
+                    <place_text> Houston, TX </place_text>
                 </div>
             </div>
         </div>
@@ -106,7 +108,7 @@
             <a href = "portfolio.html" class = "page_links">Portfolio </a> | 
             <a href = "qualifications.html" class = "page_links active">Qualifications</a> | 
             <a href = "service.html" class = "page_links">Service</a> | 
-            <a href = "service.html" class = "page_links">Style 2</a> | 
+            <a href="#" onclick="toggleStyle(); return false;" class="page_links">Styles</a> | 
             <a href = "genai.html" class = "page_links">AI</a>
         </nav>
         
